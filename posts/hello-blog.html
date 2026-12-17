@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>建站记：把博客搬到 blog.shiorko.dpdns.org · Shiorko | 希科</title>
+<meta name="description" content="仓库放 GitHub，线上跑 Cloudflare Pages，绑自定义域名，不用 *.pages.dev。">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Shiorko | 希科<small>造福人类</small></a>
+    <nav class="site-nav">
+      <a href="../index.html">首页</a>
+      <a href="../posts.html" aria-current="page">文章</a>
+      <a href="../projects.html">项目</a>
+      <a href="../about.html">关于</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article class="post">
+    <h1>建站记：把博客搬到 blog.shiorko.dpdns.org</h1>
+    <p class="meta">2026-12-17 · 建站 · Shiorko</p>
+
+    <p>之前一直没有一个正经写东西的地方。项目倒是攒了一堆，说明散在各处的 README 里，想找个东西得翻仓库。于是干脆开个博客，域名定了 <code>blog.shiorko.dpdns.org</code>。</p>
+
+    <h2>怎么搭的</h2>
+    <p>没有用任何框架，也没有构建步骤。整个站就是几个手写的 HTML 加一个 <code>style.css</code>，推到 GitHub 的 <code>Dank1n9/blog</code> 仓库，Cloudflare Pages 关联这个仓库，推送一次自动部署一次。</p>
+    <ul>
+      <li>仓库：<a href="https://github.com/Dank1n9/blog" target="_blank" rel="noopener">Dank1n9/blog</a></li>
+      <li>部署：Cloudflare Pages，production 分支是 <code>main</code></li>
+      <li>域名：<code>blog.shiorko.dpdns.org</code>，在 <code>shiorko.dpdns.org</code> 这个 zone 下加了一条 CNAME</li>
+    </ul>
+
+    <h2>为什么不直接用 pages.dev</h2>
+    <p>Cloudflare 给的 <code>xxx.pages.dev</code> 默认域名只当调试用，不对外。对外统一走自定义域名，看着也干净。</p>
+
+    <h2>页面长什么样</h2>
+    <p>浅色纸张底、宋体正文、双线页眉，标题下面一条细虚线分隔。没有渐变、没有玻璃、没有滚动动画。这年头一个博客能做到不晃眼就已经赢了一半。</p>
+    <p>文章列表是手写的静态页，加一篇就多一个 HTML 文件，再改一下列表，推上去等几十秒就上线了。简单，但够用。</p>
+
+    <h2>页脚那条链接</h2>
+    <p>每一页的页脚都挂着 <a href="https://copyright.shiorko.dpdns.org" target="_blank" rel="noopener">© 2026 Shiorko. All rights reserved.</a>，点进去是完整的版权声明和 SKR 许可证。自己写的站，署名不能丢。</p>
+
+    <a class="back" href="../posts.html">← 全部文章</a>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 <a href="https://copyright.shiorko.dpdns.org" target="_blank" rel="noopener">Shiorko. All rights reserved.</a></p>
+    <p>本站内容受 <a href="https://copyright.shiorko.dpdns.org" target="_blank" rel="noopener">SKR 许可证</a> 保护 · 唯一官方邮箱 <a href="mailto:shiorko@qq.com">shiorko@qq.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
